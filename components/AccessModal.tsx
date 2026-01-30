@@ -34,7 +34,7 @@ export default function AccessModal({ isOpen, onClose }: AccessModalProps) {
                 </p>
 
                 <a
-                    href="mailto:access@followuply.com?subject=Request Access to FollowUply"
+                    href="mailto:ahmad.tarek2005@gmail.com?subject=FollowUply%20%E2%80%93%20Access%20Request&body=Hi%2C%0D%0A%0D%0AI%E2%80%99d%20like%20to%20request%20access%20to%20FollowUply.%0D%0A%0D%0AMy%20email%3A%0D%0AMy%20use%20case%3A%0D%0A%0D%0AThanks%21"
                     className="block w-full py-3 px-4 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold rounded-lg transition-all shadow-md hover:shadow-lg active:scale-[0.98]"
                 >
                     Request Access
