@@ -2,7 +2,12 @@
 
 import { createClient } from '@/lib/supabase/client'
 
-export default function LoginButton() {
+interface LoginButtonProps {
+    className?: string;
+    children?: React.ReactNode;
+}
+
+export default function LoginButton({ className, children }: LoginButtonProps) {
     const handleLogin = async () => {
         const supabase = createClient()
 
@@ -22,9 +27,9 @@ export default function LoginButton() {
     return (
         <button
             onClick={handleLogin}
-            className="px-8 py-3 rounded-md bg-indigo-600 text-white font-medium hover:bg-indigo-700 transition-colors shadow-lg"
+            className={className || "px-8 py-3 rounded-md bg-indigo-600 text-white font-medium hover:bg-indigo-700 transition-colors shadow-lg"}
         >
-            Login with Google
+            {children || "Login with Google"}
         </button>
     )
 }

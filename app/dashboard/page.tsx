@@ -24,24 +24,22 @@ export default async function Dashboard() {
         <div className="min-h-screen bg-gray-50 p-8">
             <header className="max-w-5xl mx-auto mb-8">
                 <div className="flex justify-between items-center mb-6">
-                    <h1 className="text-2xl font-bold text-gray-900">FollowUply Dashboard</h1>
-                    <div className="text-sm text-gray-500">
-                        User: <span className="font-mono text-indigo-600 font-semibold">{user.email}</span>
-                    </div>
-                </div>
-
-                {/* Pricing Banner */}
-                <div className="bg-indigo-50 border border-indigo-100 rounded-lg p-4 flex items-center justify-between">
                     <div>
-                        <p className="text-indigo-900 font-medium">Unlock the full power of FollowUply</p>
-                        <p className="text-indigo-700 text-sm">Get AI-generated drafts, unlimited thread scanning, and more.</p>
+                        <h1 className="text-2xl font-bold text-gray-900">FollowUply Dashboard</h1>
+                        <div className="flex items-center gap-2 mt-1">
+                            <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-amber-100 text-amber-800">
+                                Private Beta
+                            </span>
+                            <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-indigo-100 text-indigo-800">
+                                Paid Access
+                            </span>
+                        </div>
                     </div>
-                    <a
-                        href="/pricing"
-                        className="px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium rounded-md transition-colors whitespace-nowrap"
-                    >
-                        Upgrade to Pro
-                    </a>
+
+                    <div className="text-sm text-gray-500 text-right">
+                        <p>Logged in as</p>
+                        <span className="font-mono text-gray-900 font-medium">{user.email}</span>
+                    </div>
                 </div>
             </header>
 
